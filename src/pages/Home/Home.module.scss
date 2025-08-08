@@ -1,0 +1,30 @@
+@import '../../styles/variables';
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: $color-primary-light;
+}
+
+.button {
+  padding: $padding-base $padding-base * 2;
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  background-color: $color-primary;
+  border: none;
+  border-radius: $border-radius;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+
+  &:hover {
+    background-color: $color-primary-hover;
+    box-shadow: 0 4px 12px $color-box-shadow;
+  }
+
+  &:active {
+    transform: scale(0.96);
+  }
+}
